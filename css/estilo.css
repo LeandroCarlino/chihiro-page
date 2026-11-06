@@ -251,16 +251,11 @@ cite { font-style: normal; }
 
 /* ---------- contenido ---------- */
 
-.contenedor > article,
-.contenedor > aside,
-.contenedor > figure {
-  margin-block: 0;
-}
-
 .portada + .contenedor { padding-bottom: 4rem; }
 
 .sinopsis {
   padding-top: 3rem;
+  margin-bottom: 3rem;
 }
 
 blockquote {
@@ -326,7 +321,7 @@ blockquote p::after { content: close-quote; }
 /* ---------- director ---------- */
 
 .director {
-  margin-top: 3rem;
+  margin-bottom: 3rem;
 }
 
 .director details {
