@@ -1,78 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Sipnosis y datos acerca de la pelicula El viaje de Chihiro"
-    />
-    <meta name="author" content="Leandro Carlino" />
-    <link rel="stylesheet" href="css/estilo.css" />
-    <title>El viaje de Chihiro</title>
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El viaje de Chihiro — sinopsis y galería</title>
+  <meta name="description" content="Sinopsis de El viaje de Chihiro (2001), de Hayao Miyazaki, con su ficha de director y una galería de 20 escenas.">
+  <meta name="author" content="Leandro Carlino">
+  <meta name="theme-color" content="#2f2a4d">
+  <meta name="color-scheme" content="light dark">
 
-  <body>
-    <header>
-      <figure>
-        <img
-          src="img/Logo.png"
-          class="logo"
-          alt="Logo de la pelicula el Viaje de Chihiro"
-        />
-      </figure>
-      <h1>El Viaje de Chihiro</h1>
-    </header>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="El viaje de Chihiro — sinopsis y galería">
+  <meta property="og:description" content="Sinopsis, director y galería de la película de Studio Ghibli.">
+  <meta property="og:locale" content="es">
+  <meta property="og:image" content="https://leandrocarlino.github.io/chihiroPage/img/og-chihiro.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <nav>
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="html/galeria.html">Galeria</a></li>
-      </ul>
-    </nav>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/chihiro.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
 
-    <main class="main-container">
-      <aside id="aside">
-        <button id="button-open" onclick="openAside()">
-          <img class="arrow" src="img/arrow.png" alt="open" />
-        </button>
-        <button id="button-close" onclick="closeAside()">
-          <img class="arrow" src="img/arrow.png" alt="close" />
-        </button>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html">
+        <img class="marca__logo" src="img/Logo.webp" alt="" width="240" height="135">
+        <span>
+          <strong>El viaje de Chihiro</strong>
+          <small>Studio Ghibli · Hayao Miyazaki · 2001</small>
+        </span>
+      </a>
 
-        <div id="aside-content">
-          <h2>Director:</h2>
-          <figure>
-            <img
-              src="img/Director.jpg"
-              alt="Imagen del director Hayao Miyazaki"
-            />
-          </figure>
-          <figcaption>Hayao Miyazaki</figcaption>
+      <nav aria-label="Principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="html/galeria.html">Galería</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada">
+      <h1>El viaje de Chihiro</h1>
+      <p class="lede">
+        Una niña caprichosa, unos padres zambullidos en la gula y un baño termal
+        donde los dioses van a descansar: el aniversario más recordado del
+        anime llega a tu pantalla en su versión más liviana.
+      </p>
+      <p class="meta">
+        <span>Fantasía</span>
+        <span>125 min</span>
+        <span>Japón · 2001</span>
+        <span><em>Oso de Oro</em> en Berlín</span>
+      </p>
+    </section>
+
+    <div class="contenedor">
+      <article class="sinopsis">
+        <blockquote cite="https://es.wikipedia.org/wiki/El_viaje_de_Chihiro">
           <p>
-            Hayao Miyazaki (宮崎 駿 Miyazaki Hayao, Bunkyō, Tokio; 5 de enero de
-            1941) es un director de cine de animación, animador, ilustrador,
-            mangaka y productor de anime japonés, de renombre internacional y
-            con una carrera de cinco décadas.
+            Aunque el camino es largo, solitario y no se ve el final,
+            puedo con mis brazos abrazar la luz.
           </p>
-          <p>
-            Junto con Isao Takahata, fundó Studio Ghibli, un estudio de
-            películas y animación.
-          </p>
-        </div>
-      </aside>
+        </blockquote>
 
-      <section class="section-container">
-        <article class="biography">
-          <h3>
-            " Aunque el camino es largo, solitario y no se ve el final, puedo
-            con mis brazos abrazar la luz. "
-          </h3>
-          <figure>
-            <img src="img/Principal.jpg" alt="Imagen principal" />
-            <figcaption><cite>El viaje de Chihiro</cite></figcaption>
-          </figure>
+        <figure class="destacada">
+          <img
+            src="img/Principal.webp"
+            alt="Chihiro y Haku en pleno vuelo, sobre la ciudad al atardecer"
+            width="1200"
+            height="750"
+            loading="eager"
+            decoding="async"
+          >
+          <figcaption><cite>El viaje de Chihiro (2001)</cite> — Chihiro y Haku</figcaption>
+        </figure>
+
+        <div class="prosa">
           <p>
             Chihiro es una niña caprichosa y testaruda de diez años que cree que
             el universo entero debe someterse a sus deseos. Cuando sus padres,
@@ -83,17 +91,17 @@
             Cuando la familia se marcha, Chihiro se agarra al ramo de flores que
             le han regalado sus amigos como si llevara en él todos sus
             recuerdos. Rumbo a su nueva casa, la familia parece equivocarse de
-            camino y de repente se encuentran al final de un misterioso callejón
+            camino y de repente se encuentra al final de un misterioso callejón
             sin salida. Allí se yergue un enorme edificio rojo con un
             interminable túnel en el centro que parece una boca gigantesca.
           </p>
           <p>
-            El túnel conduce a un pueblo fantasmal donde les espera un magnífico
-            banquete. Akio y Yugo se lanzan sobre la comida. Chihiro mira a sus
-            padres, que siguen devorando plato tras plato, cuando de repente,
-            ellos son transformados en cerdos. Sin querer han entrado en un
-            mundo habitado por dioses antiguos y seres mágicos, dominado por la
-            diabólica Yubaba, una arpía hechicera.
+            El túnel conduce a un pueblo fantasmal donde les espera un
+            magnífico banquete. Akio y Yugo se lanzan sobre la comida. Chihiro
+            mira a sus padres, que siguen devorando plato tras plato, cuando de
+            repente, ellos son transformados en cerdos. Sin querer han entrado
+            en un mundo habitado por dioses antiguos y seres mágicos, dominado
+            por la diabólica Yubaba, una arpía hechicera.
           </p>
           <p>
             Yubaba le explica a Chihiro que a los intrusos los transforman en
@@ -104,40 +112,68 @@
           <p>
             Afortunadamente Chihiro encuentra un aliado en forma del enigmático
             Haku. Para postergar su terrible destino y para sobrevivir en este
-            extraño y peligroso mundo debe hacerse útil, debe trabajar. Chihiro
-            sale de su pereza habitual pero a la vez debe renunciar a su
-            humanidad, a sus recuerdos e incluso a su nombre...
+            extraño y peligroso mundo debe hacerse útil, debe trabajar.
+            Chihiro sale de su pereza habitual pero a la vez debe renunciar a
+            su humanidad, a sus recuerdos e incluso a su nombre…
           </p>
-        </article>
-      </section>
-      <section class="right-aside"></section>
-    </main>
+        </div>
+      </article>
 
-    <footer>
-      <p>© Leandro M. Carlino</p>
-      <p>
-        <a
-          href="https://es.wikipedia.org/wiki/El_viaje_de_Chihiro"
-          target="_blank"
-          >Más información</a
+      <aside class="director">
+        <details>
+          <summary>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            <span>El director</span>
+          </summary>
+          <div class="director__cuerpo">
+            <figure>
+              <img
+                src="img/Director.webp"
+                alt="Retrato de Hayao Miyazaki"
+                width="514"
+                height="640"
+                loading="lazy"
+                decoding="async"
+              >
+              <figcaption>Hayao Miyazaki</figcaption>
+            </figure>
+            <p>
+              Hayao Miyazaki (宮崎 駿, Bunkyō, Tokio; 5 de enero de 1941) es un
+              director de cine de animación, animador, ilustrador, mangaka y
+              productor de anime japonés, de renombre internacional y con una
+              carrera de cinco décadas.
+            </p>
+            <p>
+              Junto con Isao Takahata, fundó Studio Ghibli, un estudio de
+              películas y animación.
+            </p>
+          </div>
+        </details>
+      </aside>
+
+      <figure class="tren">
+        <img
+          src="img/spiritedawaytrain.webp"
+          alt="Animación: el tren nocturno que cruza el mar"
+          width="800"
+          height="444"
+          loading="lazy"
+          decoding="async"
         >
-      </p>
-    </footer>
+        <figcaption><cite>El viaje de Chihiro</cite> — a bordo del tren</figcaption>
+      </figure>
+    </div>
+  </main>
 
-    <script type="text/javascript">
-      function openAside() {
-        document.getElementById("aside").style.width = "300px";
-        document.getElementById("aside-content").style.display = "block";
-        document.getElementById("button-open").style.display = "none";
-        document.getElementById("button-close").style.display = "block";
-      }
-
-      function closeAside() {
-        document.getElementById("aside").style.width = "3vh";
-        document.getElementById("aside-content").style.display = "none";
-        document.getElementById("button-open").style.display = "block";
-        document.getElementById("button-close").style.display = "none";
-      }
-    </script>
-  </body>
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <span>© 2026 Leandro M. Carlino</span>
+      <span>
+        <a href="https://es.wikipedia.org/wiki/El_viaje_de_Chihiro" target="_blank" rel="noopener">
+          Más información en Wikipedia ↗
+        </a>
+      </span>
+    </div>
+  </footer>
+</body>
 </html>

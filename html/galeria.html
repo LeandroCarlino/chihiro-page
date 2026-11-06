@@ -1,150 +1,252 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Sipnosis y datos acerca de la pelicula El viaje de Chihiro"
-    />
-    <meta name="author" content="Leandro Carlino" />
-    <link rel="stylesheet" href="../css/estilo.css" />
-    <title>El viaje de Chihiro</title>
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería — El viaje de Chihiro</title>
+  <meta name="description" content="Galería con 20 escenas de El viaje de Chihiro: el baño termal, Sin Cara, el dragón de Haku y el tren nocturno.">
+  <meta name="author" content="Leandro Carlino">
+  <meta name="theme-color" content="#2f2a4d">
+  <meta name="color-scheme" content="light dark">
 
-  <body>
-    <header>
-      <figure>
-        <img
-          src="../img/Logo.png"
-          class="logo"
-          alt="Logo de la pelicula el Viaje de Chihiro"
-        />
-      </figure>
-      <h1>El Viaje de Chihiro</h1>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Galería — El viaje de Chihiro">
+  <meta property="og:description" content="20 escenas de El viaje de Chihiro.">
+  <meta property="og:locale" content="es">
+  <meta property="og:image" content="https://leandrocarlino.github.io/chihiroPage/img/og-chihiro.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/estilo.css">
+  <script src="../js/chihiro.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="../index.html">
+        <img class="marca__logo" src="../img/Logo.webp" alt="" width="240" height="135">
+        <span>
+          <strong>El viaje de Chihiro</strong>
+          <small>Studio Ghibli · Hayao Miyazaki · 2001</small>
+        </span>
+      </a>
+
+      <nav aria-label="Principal">
+        <a href="../index.html">Inicio</a>
+        <a href="galeria.html" aria-current="page">Galería</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <header class="pagina__head">
+      <p class="kicker">20 escenas</p>
+      <h1>Galería</h1>
+      <p class="lede">
+        Del auto a la casa nueva, del puño de oro a la escalera del baño:
+        veinte cuadros del viaje. Tocá una imagen para verla en grande
+        y movete con las flechas del teclado.
+      </p>
     </header>
 
-    <nav>
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="galeria.html">Galeria</a></li>
-      </ul>
-    </nav>
-
-    <main class="main-container">
-      <section>
-        <article class="galery">
+    <ul class="galeria">
+        <li>
           <figure>
-            <img src="../img/1.jpg" alt="Chihiro con sus padres" />
-            <figcaption>Chihiro con sus padres</figcaption>
+            <img src="../img/1.webp"
+                 alt="Chihiro, Akio y Yugo en el carro, camino a la casa nueva"
+                 width="1200" height="630"
+                 decoding="async">
+            <figcaption>Chihiro y sus padres en el auto</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/2.jpg" alt="Las damas de los baños termales" />
-            <figcaption>Las damas de los baños termales</figcaption>
+            <img src="../img/2.webp"
+                 alt="Chihiro en el asiento trasero apretando el ramo que le regalaron"
+                 width="1128" height="635"
+                 decoding="async">
+            <figcaption>Chihiro se agarra al ramo de flores</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/3.jpg" alt="Susawataris" />
-            <figcaption>Susawataris</figcaption>
+            <img src="../img/3.webp"
+                 alt="Los pequeños susuwatari recogiendo estrellitas en la hornalla"
+                 width="1024" height="581"
+                 decoding="async">
+            <figcaption>Susuwatari</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/4.jpg" alt="Chihiro en el tren con Sin Cara" />
-            <figcaption>Chihiro en el tren con Sin Cara</figcaption>
+            <img src="../img/4.webp"
+                 alt="Chihiro sentada junto a un pasajero desmaterializado"
+                 width="1200" height="649" loading="lazy"
+                 decoding="async">
+            <figcaption>En la sala de espera del tren</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/5.png" alt="Chihiro con Haku" />
-            <figcaption>Chihiro con Haku</figcaption>
+            <img src="../img/5.webp"
+                 alt="Chihiro y Haku conversando al atardecer, a la salida del baño"
+                 width="1200" height="651" loading="lazy"
+                 decoding="async">
+            <figcaption>Chihiro y Haku</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/6.jpg" alt="Tren con espiritus" />
-            <figcaption>Tren con espiritus</figcaption>
+            <img src="../img/6.webp"
+                 alt="Chihiro y Sin Cara asomados en la ventana del tren nocturno"
+                 width="1200" height="630" loading="lazy"
+                 decoding="async">
+            <figcaption>El fantasma y Sin Cara en el tren</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/7.jpg" alt="Banquete con compañia" />
-            <figcaption>Banquete con compañia</figcaption>
+            <img src="../img/7.webp"
+                 alt="Zeniba y Kaonashi en la mesa del té con Chihiro y una torta"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>En casa de Zeniba</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/8.jpg" alt="Despedida a Chihiro" />
-            <figcaption>Despedida a Chihiro</figcaption>
+            <img src="../img/8.webp"
+                 alt="El frente rojo del baño termal, rebosante de dioses en fumigación"
+                 width="1200" height="649" loading="lazy"
+                 decoding="async">
+            <figcaption>Llegada al baño</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/9.jpg" alt="Ofrecimiento de Sin Cara" />
-            <figcaption>Ofrecimiento de Sin Cara</figcaption>
+            <img src="../img/9.webp"
+                 alt="Kaonashi asomando desde el interior de la sala"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Sin Cara en la pared</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/10.jpg" alt="Dragón" />
-            <figcaption>Dragón</figcaption>
+            <img src="../img/10.webp"
+                 alt="El dragón blanco de Haku despegando y dejando chispas en el aire"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>El dragón vuela</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/11.jpg" alt="Puerto" />
-            <figcaption>Puerto</figcaption>
+            <img src="../img/11.webp"
+                 alt="Chihiro apoyada en la baranda, mirando el mar y el castillo"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Chihiro mira el cielo</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/12.jpg" alt="Chihiro con Haku" />
-            <figcaption>Chihiro con Haku</figcaption>
+            <img src="../img/12.webp"
+                 alt="Lin abraza a Chihiro en el pasillo con flores rojas"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Lin y Chihiro en el pasillo</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/13.jpg" alt="Chihiro y el dragón" />
-            <figcaption>Chihiro y el dragón</figcaption>
+            <img src="../img/13.webp"
+                 alt="Chihiro abrazando a Haku mientras recupera su forma de dragón"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Chihiro abraza a Haku</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/14.jpg" alt="Puerta misteriosa" />
-            <figcaption>Puerta misteriosa</figcaption>
+            <img src="../img/14.webp"
+                 alt="El túnel entre árboles verdes, con el antro al fondo"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>El túnel de entrada</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/15.jpg" alt="Interior de casa" />
-            <figcaption>Interior de casa</figcaption>
+            <img src="../img/15.webp"
+                 alt="La sala grande de descanso con chimenea y brasas encendidas"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Interior del baño</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/16.jpg" alt="Chihiro en el auto" />
-            <figcaption>Chihiro en el auto</figcaption>
+            <img src="../img/16.webp"
+                 alt="Chihiro con el ramo ya seco en el asiento trasero del auto"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Chihiro de regreso</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/17.jpg" alt="Trabajo en aguas termales" />
-            <figcaption>Trabajo en aguas termales</figcaption>
+            <img src="../img/17.webp"
+                 alt="Lin empuja la carreta de fideos con sus bestias de carga"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Trabajo en el baño</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/18.jpg" alt="Haku" />
-            <figcaption>Haku</figcaption>
+            <img src="../img/18.webp"
+                 alt="Chihiro le da a Haku el pastel de Zeniba en la mano"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>Chihiro y el pastel de Zeniba</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/19.jpg" alt="Sapo recibe oro" />
-            <figcaption>Huesped recibe oro</figcaption>
+            <img src="../img/19.webp"
+                 alt="El supervisa-sapo recibiendo un puñado de oro de Kaonashi"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>El sapo recibe oro</figcaption>
           </figure>
-
+        </li>
+        <li>
           <figure>
-            <img src="../img/20.jpg" alt="Aguas termales" />
-            <figcaption>Aguas termales</figcaption>
+            <img src="../img/20.webp"
+                 alt="El edificio del baño iluminado de noche, con el puente de madera"
+                 width="1200" height="650" loading="lazy"
+                 decoding="async">
+            <figcaption>El baño termal de noche</figcaption>
           </figure>
-        </article>
-      </section>
-    </main>
+        </li>
+    </ul>
+  </main>
 
-    <footer>
-      <p>© Copyright 2021</p>
-      <p>
-        <a href="https://es.wikipedia.org/wiki/El_viaje_de_Chihiro"
-          >Más información</a
-        >
-      </p>
-    </footer>
-  </body>
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <span>© 2026 Leandro M. Carlino</span>
+      <span>
+        <a href="https://es.wikipedia.org/wiki/El_viaje_de_Chihiro" target="_blank" rel="noopener">
+          Más información en Wikipedia ↗
+        </a>
+      </span>
+    </div>
+  </footer>
+</body>
 </html>

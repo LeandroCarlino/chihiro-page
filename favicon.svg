@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="El viaje de Chihiro">
+  <defs>
+    <clipPath id="r"><rect width="64" height="64" rx="13"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="64" height="64" fill="#2f2a4d"/>
+    <circle cx="32" cy="34" r="19" fill="#524a8f" opacity="0.55"/>
+    <g fill="#d8544a">
+      <path d="M6 17c9-3.5 43-3.5 52 0l-1.6 6.4C49 20.7 15 20.7 7.7 23.4z"/>
+      <rect x="7.5" y="26.5" width="49" height="3.6" rx="1.8"/>
+      <rect x="17.5" y="30" width="5.4" height="26" rx="2.4"/>
+      <rect x="41.1" y="30" width="5.4" height="26" rx="2.4"/>
+      <rect x="30.8" y="30" width="2.4" height="9" rx="1.2"/>
+    </g>
+  </g>
+</svg>
