@@ -2,7 +2,7 @@
 
 Fansite estático de *El viaje de Chihiro* (2001), de Hayao Miyazaki: sinopsis con la ficha del director y una galería de 20 escenas con lightbox.
 
-**Demo:** https://leandrocarlino.github.io/chihiroPage/
+**Demo:** https://leandrocarlino.github.io/chihiro-page/
 
 ## Qué cambió en la reescritura
 
